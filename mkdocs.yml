@@ -1,0 +1,11 @@
+site_name: Outfame developer docs
+site_description: Outfame MCP server, A2A agent and REST API for AI agents and developers
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, "https://outfame.readthedocs.io/en/latest/"]
+repo_url: https://github.com/outfame-team/outfame-mcp
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - MCP server: mcp-server.md
+  - A2A agent: a2a-agent.md
+  - REST API: rest-api.md
